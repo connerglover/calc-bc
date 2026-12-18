@@ -20,7 +20,7 @@ Hass et al., *Thomas' Calculus: Early Transcendentals*, 15th ed. They cover func
 | `notes/template.typ` | Shared notes styling: cover, contents, running heads, numbered theorem/definition/example boxes, themes. |
 | `notes/notes.pdf` | The compiled notes. |
 | `slides/` | Animated lessons, one per section, built with [manim](https://www.manim.community) and [manim-slides](https://github.com/jeertmans/manim-slides). See [`slides/README.md`](slides/README.md). |
-| `resources/e-textbook.pdf` | The source textbook. |
+| `resources/e-textbook.pdf` | The source textbook (local only, not included in this repository). |
 
 ## Progress
 

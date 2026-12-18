@@ -73,3 +73,6 @@ CLAUDE.local.md
 .impeccable/live/inject-journal.json
 
 # ===== Project-specific rules =====
+
+# Source textbook: kept locally, not redistributed
+/resources/e-textbook.pdf
