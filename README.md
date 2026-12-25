@@ -2,11 +2,6 @@
 
 Course notes and animated lesson slides for AP Calculus BC at Carmel Catholic High School,
 based on Demana et al., *Calculus: Graphical, Numerical, Algebraic*, 6th ed., AP ed. (Pearson, 2020).
-
-The existing slides (`section_1_1`, `section_1_2`) were made from an earlier version of these notes that followed
-Hass et al., *Thomas' Calculus: Early Transcendentals*, 15th ed. They cover functions and transformations
-(now part of Section 0.2), not the new Sections 1.1 and 1.2.
-
 ## Authorship
 
 - **Notes:** written by Conner Glover from the 6th edition AP textbook.
